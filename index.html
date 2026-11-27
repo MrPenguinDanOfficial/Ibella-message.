@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>For Ibella</title>
+  <style>
+    body {
+      background-color: #f0e6ff;
+      color: #222222;
+      font-family: "Comic Sans MS", Arial, sans-serif;
+      margin: 0;
+      padding: 20px;
+    }
+
+    /* Top right dark mode text */
+    .top-right {
+      text-align: right;
+      margin-bottom: 20px;
+    }
+
+    .dark-btn {
+      background-color: #9d75cb;
+      color: white;
+      border: 2px solid #5c3d82;
+      padding: 8px 12px;
+      border-radius: 10px;
+      font-family: "Comic Sans MS", Arial, sans-serif;
+      font-size: 14px;
+      cursor: pointer;
+    }
+
+    .dark-btn:hover {
+      background-color: #7b52ab;
+    }
+
+    /* Main message box */
+    .box {
+      background-color: white;
+      border: 4px solid #9d75cb;
+      border-radius: 15px;
+      max-width: 600px;
+      margin: 0 auto;
+      padding: 25px;
+    }
+
+    h1 {
+      color: #7b52ab;
+      text-align: center;
+    }
+
+    p {
+      font-size: 18px;
+      line-height: 1.6;
+    }
+
+    .quote {
+      background-color: #f7f0ff;
+      border-left: 5px solid #9d75cb;
+      padding: 10px 15px;
+      margin: 20px 0;
+      font-weight: bold;
+    }
+
+    /* Dark Mode Colors */
+    body.dark {
+      background-color: #181820;
+      color: #eeeeee;
+    }
+
+    body.dark .box {
+      background-color: #252533;
+      border-color: #b592e0;
+    }
+
+    body.dark h1 {
+      color: #cfaeff;
+    }
+
+    body.dark .quote {
+      background-color: #323244;
+      border-left-color: #b592e0;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="top-right">
+    <button class="dark-btn" onclick="toggleDark()">
+      Here's darkmode of the light is hurting your eyes (it is to me)
+    </button>
+  </div>
+
+  <div class="box">
+    <h1>Dear Ibella,</h1>
+
+    <p>
+      I was really sad to hear about what you are going through right now with cancer. I wanted to make this webpage for you to let you know that I am thinking about you.
+    </p>
+
+    <p>
+      I am praying for you everyday! And it is not only me, everyone else is praying for you too. You don't have to go through this alone because so many people care about you and want you to get better.
+    </p>
+
+    <div class="quote">
+      Stay strong Ibella! We are all cheering for you and praying for you every single day!
+    </div>
+
+    <p>
+      Make sure you get lots of rest and take things one day at a time. You don't even have to reply to this, I just wanted you to see it and know we are all here for you.
+    </p>
+
+    <p>
+      From,<br>
+      <b>[Yanis Mertani] <br> love ya,</b>
+    </p>
+  </div>
+
+  <script>
+    function toggleDark() {
+      document.body.classList.toggle("dark");
+    }
+  </script>
+
+</body>
+</html>
